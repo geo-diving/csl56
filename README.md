@@ -7,6 +7,8 @@ Le site définitif sera construit dans **Google Sites** (offre Google pour les a
 
 - `index.html` : Accueil
 - `club.html` : Le Club
+- `ecole.html` : École de plongée (N1 à MF1, une seule page pour le référencement)
+- `exploration.html` : Exploration (sites, sorties, bateaux)
 - `decouvrir.html` : Découvrir la plongée (baptêmes)
 - `apnee.html` : Apnée (et tir sur cible)
 - `handisub.html` : Handisub
