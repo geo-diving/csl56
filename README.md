@@ -7,7 +7,7 @@ Le site définitif sera construit dans **Google Sites** (offre Google pour les a
 
 - `index.html` : Accueil
 - `club.html` : Le Club
-- `css/style.css` : styles communs (thème : bleu marine `#0E2A47`, bleu canard `#0E7383`, polices Montserrat et Lato)
+- `css/style.css` : styles communs (couleurs du logo : orange `#F26514`, turquoise `#00A3BA`, noir `#111111` ; turquoise foncé `#006F80` pour les liens ; polices Montserrat et Lato)
 - `js/maquette.js` : menu mobile et bouton « Afficher les blocs Google Sites » (aides de présentation, inutiles dans Sites)
 
 Site 100 % statique : aucun code serveur, aucune base de données, aucune compilation.
@@ -21,7 +21,8 @@ La balise `noindex` empêche le référencement de la maquette.
 
 | Maquette | Google Sites |
 | --- | --- |
-| Menu en haut, logo + nom | Paramètres > Navigation : en haut |
+| Menu en haut, logo + nom | Paramètres > Navigation : en haut ; logo et favicon dans Paramètres > Marque |
+| Couleurs | Thème personnalisé : orange `#F26514` (boutons, texte noir), noir et turquoise clair pour les sections |
 | Grand visuel d'accueil | En-tête de type « Couverture » |
 | Visuel des autres pages | En-tête de type « Bannière » |
 | Fonds blanc / bleu clair / bleu marine | Style de section : Normal / Accentué 1 / Accentué 2 |

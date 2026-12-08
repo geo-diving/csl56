@@ -1,18 +1,23 @@
 /* Maquette du site du CSL – reproduit ce que permet Google Sites */
 :root {
-  --navy: #0E2A47;
-  --teal: #0E7383;
-  --cover: #24465F;
-  --light: #EEF4F6;
-  --photo: #C9DCE2;
-  --ink: #1F2A33;
-  --muted: #556B75;
-  --line: #DCE5E8;
+  /* Couleurs du logo */
+  --orange: #F26514;   /* anneau du logo : aplats, boutons (texte noir) */
+  --turquoise: #00A3BA;/* mer du logo : référence pour le thème Google Sites */
+  --black: #111111;    /* pieuvre et hermines */
+  /* Nuances accessibles dérivées */
+  --teal: #006F80;     /* liens et titres sur fond clair (contraste 5,9:1) */
+  --cover: #006F80;    /* fond des en-têtes en attendant les photos */
+  --light: #E6F6F8;    /* sections « accentuées 1 » */
+  --photo: #CDEBF0;
+  --ink: #1A1A1A;
+  --muted: #4A5A60;
+  --line: #D6E4E7;
+  --navy: var(--black);
 }
 
 * { box-sizing: border-box; }
 body { margin: 0; background: #fff; color: var(--ink); font: 17px/1.6 Lato, sans-serif; }
-h1, h2, h3 { font-family: Montserrat, sans-serif; margin: 0; line-height: 1.2; }
+h1, h2, h3 { font-family: Montserrat, sans-serif; font-weight: 800; margin: 0; line-height: 1.2; }
 p, ul { margin: 0; }
 a { color: var(--teal); }
 a:hover { color: var(--navy); }
@@ -23,21 +28,21 @@ a:hover { color: var(--navy); }
 .grid3 { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 28px; }
 .grid2 { display: grid; grid-template-columns: repeat(auto-fit, minmax(320px, 1fr)); gap: 40px; align-items: start; }
 .title-row { display: flex; flex-wrap: wrap; align-items: center; gap: 12px; }
-h2 { font-size: 32px; color: var(--navy); }
+h2 { font-size: 32px; color: var(--black); }
 .dark h2, .dark { color: #fff; }
 .dark p, .dark li { color: #E3EEF1; }
 
 /* Bandeau maquette */
-.mock-banner { background: var(--navy); color: #fff; font-size: 13px; text-align: center; padding: 6px 12px; }
+.mock-banner { background: var(--black); color: #fff; font-size: 13px; text-align: center; padding: 6px 12px; }
 
 /* En-tête du site (navigation en haut) */
 .site-header { background: #fff; border-bottom: 1px solid var(--line); position: sticky; top: 0; z-index: 10; }
 .site-header .bar { max-width: 1200px; margin: 0 auto; padding: 14px 24px; display: flex; align-items: center; justify-content: space-between; gap: 16px; flex-wrap: wrap; }
 .brand { display: flex; align-items: center; gap: 12px; text-decoration: none; color: var(--navy); font: 700 17px Montserrat, sans-serif; }
-.logo { width: 44px; height: 44px; border-radius: 50%; background: var(--navy); color: #fff; display: flex; align-items: center; justify-content: center; font-size: 13px; }
+.logo { width: 56px; height: 56px; display: block; }
 .menu { display: flex; flex-wrap: wrap; gap: 4px 22px; font-size: 15px; }
 .menu a { color: var(--ink); text-decoration: none; padding: 6px 0; border-bottom: 3px solid transparent; }
-.menu a[aria-current="page"] { color: var(--navy); font-weight: 700; border-bottom-color: var(--teal); }
+.menu a[aria-current="page"] { color: var(--black); font-weight: 700; border-bottom-color: var(--orange); }
 .menu-toggle { display: none; background: none; border: 0; padding: 10px; cursor: pointer; color: var(--navy); }
 
 @media (max-width: 760px) {
@@ -58,18 +63,20 @@ h2 { font-size: 32px; color: var(--navy); }
 .banner .wrap { padding: 56px 24px; }
 .banner h1 { font-size: clamp(32px, 5vw, 44px); color: #fff; }
 .banner p { margin-top: 10px; font-size: 19px; color: #E3EEF1; }
-.photo-credit { position: absolute; top: 16px; right: 24px; font-size: 13px; color: var(--photo); }
+.photo-credit { position: absolute; top: 16px; right: 24px; font-size: 13px; color: #E6F6F8; }
 
 /* Fonds de section Google Sites */
 .bg-light { background: var(--light); }
-.bg-dark { background: var(--navy); }
+.bg-dark { background: var(--black); }
 
 /* Boutons */
 .buttons { display: flex; flex-wrap: wrap; gap: 16px; justify-content: center; align-items: center; }
-.btn { display: inline-block; font-weight: 700; text-decoration: none; padding: 14px 30px; border-radius: 6px; border: 2px solid var(--teal); }
-.btn-primary { background: var(--teal); color: #fff; }
-.btn-primary:hover { background: var(--navy); border-color: var(--navy); color: #fff; }
-.btn-outline { background: #fff; color: var(--teal); }
+.btn { display: inline-block; font-weight: 700; text-decoration: none; padding: 14px 30px; border-radius: 6px; border: 2px solid var(--black); }
+.btn-primary { background: var(--orange); border-color: var(--orange); color: var(--black); }
+.btn-primary:hover { background: var(--black); border-color: var(--black); color: #fff; }
+.btn-outline { background: #fff; color: var(--black); }
+.btn-outline:hover { background: var(--black); color: #fff; }
+.dark .btn-outline { border-color: #fff; }
 
 /* Photos à venir */
 .photo { background: var(--photo); border-radius: 6px; display: flex; align-items: center; justify-content: center; text-align: center; padding: 16px; font-size: 14px; color: #33505C; min-height: 190px; }
@@ -80,10 +87,10 @@ h2 { font-size: 32px; color: var(--navy); }
 .card p { font-size: 16px; }
 
 .stats { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 28px; text-align: center; }
-.stats strong { display: block; font: 700 44px Montserrat, sans-serif; color: #fff; }
+.stats strong { display: block; font: 800 44px Montserrat, sans-serif; color: var(--orange); }
 
 /* Intégrations (Maps, Agenda, Forms) */
-.embed { background: #DCE8EC; border: 1px solid #B7CCD3; border-radius: 6px; min-height: 340px; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 6px; color: #33505C; }
+.embed { background: var(--photo); border: 1px solid #A9D6DE; border-radius: 6px; min-height: 340px; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 6px; color: #33505C; }
 .agenda { background: #fff; border: 1px solid #B7CCD3; border-radius: 6px; padding: 20px; }
 .agenda div { display: flex; gap: 20px; padding: 12px 0; border-bottom: 1px solid #E3EBEE; font-size: 16px; }
 .agenda span { font-weight: 700; color: var(--teal); min-width: 120px; }
