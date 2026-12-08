@@ -21,7 +21,7 @@ La balise `noindex` empêche le référencement de la maquette.
 
 | Maquette | Google Sites |
 | --- | --- |
-| Menu en haut, logo + nom | Paramètres > Navigation : en haut ; logo et favicon dans Paramètres > Marque |
+| Menu en haut, logo + nom | Paramètres > Navigation : en haut ; logo et favicon dans Paramètres > Images de marque |
 | Couleurs | Thème personnalisé : orange `#F26514` (boutons, texte noir), noir et turquoise clair pour les sections |
 | Grand visuel d'accueil | En-tête de type « Couverture » |
 | Visuel des autres pages | En-tête de type « Bannière » |
