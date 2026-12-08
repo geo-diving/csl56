@@ -10,6 +10,8 @@ Le site définitif sera construit dans **Google Sites** (offre Google pour les a
 - `decouvrir.html` : Découvrir la plongée (baptêmes)
 - `apnee.html` : Apnée (et tir sur cible)
 - `handisub.html` : Handisub
+- `nitrox.html` : Nitrox
+- `tiv.html` : Inspection des bouteilles (TIV)
 - `developpement-durable.html` : Développement durable (sous-page du Club)
 - `css/style.css` : styles communs (couleurs du logo : orange `#F26514`, turquoise `#00A3BA`, noir `#111111` ; turquoise foncé `#006F80` pour les liens ; polices Montserrat et Lato)
 - `js/maquette.js` : menu mobile et bouton « Afficher les blocs Google Sites » (aides de présentation, inutiles dans Sites)
