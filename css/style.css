@@ -116,3 +116,13 @@ details p { margin-top: 8px; color: var(--muted); }
 .gs { display: none; font: 700 11px/1 Lato, sans-serif; letter-spacing: .04em; text-transform: uppercase; color: #7A4B00; background: #FFF4DC; border: 1.5px dashed #C98A1B; border-radius: 4px; padding: 5px 8px; align-self: flex-start; }
 .show-blocks .gs { display: inline-block; }
 .blocks-toggle { position: fixed; left: 16px; bottom: 16px; z-index: 20; background: #FFF4DC; color: #7A4B00; border: 1.5px dashed #C98A1B; border-radius: 6px; padding: 10px 14px; font: 700 13px Lato, sans-serif; cursor: pointer; }
+
+/* En-tête avec photo (Google Sites : en-tête « Couverture » avec image, option de lisibilité du texte) */
+.cover.has-photo { background: #0b2a33 var(--cover-img) center / cover no-repeat; }
+.cover.has-photo::before { content: ""; position: absolute; inset: 0; background: rgba(0, 0, 0, .3); }
+.cover.has-photo .wrap, .cover.has-photo .photo-credit { position: relative; }
+.cover.has-photo h1, .cover.has-photo p { text-shadow: 0 1px 12px rgba(0,0,0,.35); }
+.cover.text-right .wrap { display: flex; flex-direction: column; align-items: flex-end; text-align: right; }
+.cover.text-right h1 { max-width: 400px; font-size: clamp(34px, 4.4vw, 50px); }
+.cover.text-right p { max-width: 360px; font-size: 19px; }
+@media (max-width: 760px) { .cover.text-right .wrap { align-items: flex-start; text-align: left; } .cover.has-photo::before { background: rgba(0, 0, 0, .55); } }
