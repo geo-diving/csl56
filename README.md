@@ -10,6 +10,7 @@ Le site définitif sera construit dans **Google Sites** (offre Google pour les a
 - `decouvrir.html` : Découvrir la plongée (baptêmes)
 - `apnee.html` : Apnée (et tir sur cible)
 - `handisub.html` : Handisub
+- `biologie.html` : Biologie sous-marine
 - `nitrox.html` : Nitrox
 - `tiv.html` : Inspection des bouteilles (TIV)
 - `developpement-durable.html` : Développement durable (sous-page du Club)
