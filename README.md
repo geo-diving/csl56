@@ -1,6 +1,6 @@
 # Maquette du site du Club Subaquatique Lorientais (CSL)
 
-Maquette HTML de présentation, publiée sur **csl56.geo-diving.fr**.
+Maquette HTML de présentation, publiée sur **csl56.test.geo-diving.fr**.
 Le site définitif sera construit dans **Google Sites** (offre Google pour les associations). La maquette n'utilise que des éléments reproductibles dans Sites.
 
 ## Contenu
@@ -14,7 +14,7 @@ Site 100 % statique : aucun code serveur, aucune base de données, aucune compil
 
 ## Déploiement sur le sous-domaine
 
-Faire pointer le virtual host de `csl56.geo-diving.fr` sur ce dossier, puis mettre à jour avec un `git pull`.
+Faire pointer le virtual host de `csl56.test.geo-diving.fr` sur ce dossier, puis mettre à jour avec un `git pull`.
 La balise `noindex` empêche le référencement de la maquette.
 
 ## Correspondance avec Google Sites
