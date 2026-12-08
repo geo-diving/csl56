@@ -1,3 +1,4 @@
+Options -Indexes
 # Bloque l'accès au dépôt git et aux fichiers internes de la maquette
 RedirectMatch 404 /\.git
 RedirectMatch 404 /README\.md$
