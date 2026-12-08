@@ -7,6 +7,7 @@ Le site définitif sera construit dans **Google Sites** (offre Google pour les a
 
 - `index.html` : Accueil
 - `club.html` : Le Club
+- `decouvrir.html` : Découvrir la plongée (baptêmes)
 - `apnee.html` : Apnée (et tir sur cible)
 - `handisub.html` : Handisub
 - `developpement-durable.html` : Développement durable (sous-page du Club)
